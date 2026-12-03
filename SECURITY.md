@@ -7,7 +7,8 @@ something old, update first, the bug might already be fixed.
 
 | Version | Supported          |
 | ------- | ------------------ |
-| 0.5.x   | :white_check_mark: |
+| 0.6.x   | ✅
+| 0.5.x   | ❌
 | 0.4.x   | ❌
 | 0.3.x   | :x:                |
 | 0.2.x   | :x:                |
