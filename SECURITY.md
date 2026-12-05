@@ -7,7 +7,8 @@ something old, update first, the bug might already be fixed.
 
 | Version | Supported          |
 | ------- | ------------------ |
-| 0.8.x   | ✅
+| 0.9.x   | ✅ 
+| 0.8.x   | ❌
 | 0.7.x   | ❌                
 | 0.6.x   | ❌
 | 0.5.x   | ❌
